@@ -1,0 +1,5 @@
+openai>=1.0.0
+pyobjc-framework-Cocoa>=10.0
+pyobjc-framework-Quartz>=10.0
+pyobjc-framework-SystemConfiguration>=10.0
+pyobjc-framework-Accessibility>=10.0 
